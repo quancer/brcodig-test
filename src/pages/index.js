@@ -186,12 +186,15 @@ export default function LogicQuizApp() {
       <div className="mx-auto max-w-5xl">
         <div className="mb-8 rounded-3xl border border-cyan-500/30 bg-gradient-to-r from-blue-600 via-purple-600 to-cyan-500 p-6 shadow-2xl">
           <h1 className="text-3xl md:text-5xl font-black leading-tight">
+            BR CODING KHUVSGUL
+          </h1>
+          <h1 className="text-3xl md:text-5xl font-black leading-tight">
             20 Логик Бодлогын Сорил
           </h1>
           <p className="mt-3 text-base md:text-lg text-white/90">
-            C++ олимпиадын анхан шатны сурагчдад зориулсан онлайн шалгалт.
-            Асуулт бүрээс нэг хариулт сонгоод төгсгөлд нь оноо болон дүгнэлтээ
-            хараарай.
+            Программчлалын олимпиадын анхан шатны сурагчдад зориулсан онлайн
+            шалгалт. Асуулт бүрээс нэг хариулт сонгоод төгсгөлд нь оноо болон
+            дүгнэлтээ хараарай.
           </p>
         </div>
 
